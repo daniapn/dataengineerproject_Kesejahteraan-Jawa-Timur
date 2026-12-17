@@ -1,0 +1,12 @@
+version: 2
+models:
+  - name: silver_indikator
+    columns:
+      - name: kode_wilayah
+        tests: [not_null]
+      - name: ipm
+        tests: [not_null]
+      - name: persen_miskin
+        tests: [not_null]
+      - name: tpt
+        tests: [not_null]

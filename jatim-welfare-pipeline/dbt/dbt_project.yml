@@ -1,0 +1,13 @@
+name: jatim
+version: "1.0"
+profile: jatim
+model-paths: ["models"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+models:
+  jatim:
+    +materialized: table
+    silver:
+      +schema: silver
+    gold:
+      +schema: gold
