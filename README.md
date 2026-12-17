@@ -10,7 +10,7 @@ Analisis mencakup 38 kabupaten/kota di Jawa Timur selama periode 2021–2025 den
 
 ## Dashboard Preview
 
-![Dashboard Kesejahteraan Jawa Timur](images/dashboard.png)
+![Dashboard Kesejahteraan Jawa Timur](jatim-welfare-pipeline/images/dashboard.png)
 
 ## Project Objectives
 
